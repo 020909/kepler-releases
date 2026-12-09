@@ -6,7 +6,7 @@ Each release holds the Apple Silicon and Intel dmg for macOS 13 or newer and, fr
 
 ```
 shasum -a 256 Kepler-arm64.dmg
-sha256sum Kepler-0.9.0-beta.2-amd64.deb
+sha256sum Kepler-0.9.0-beta.3-amd64.deb
 ```
 
 The builds are unsigned betas and run simulation only. See https://kyroslabs.tech/download for install steps and https://kyroslabs.tech/changelog for what changed.
